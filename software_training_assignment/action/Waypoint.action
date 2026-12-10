@@ -1,0 +1,7 @@
+float32 x
+float32 y
+---
+# Elapsed time in nanoseconds
+int64 duration
+---
+float32 distance
